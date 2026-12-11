@@ -59,7 +59,7 @@ Standalone nnU-Net training and preprocessing also honor `nnUNet_raw`, `nnUNet_p
 3. Extract the selected radiomics features and measure the maximum inscribed circle diameter (MICD) on the MaxROI mask in pixels. Apply the fixed training Z-score parameters.
 4. Run the stent and framing-coil models and review the two outputs.
 
-This source distribution does not include trained model artifacts, patient images or masks, cohort-level feature tables, training normalization tables, or prediction files. Running the exact frozen models requires authorized access to those external artifacts and the recorded training settings. The public source alone does not reproduce the reported predictions.
+This source distribution does not include trained model artifacts, patient images or masks, cohort-level feature tables, training normalization tables, or prediction files. Running the exact frozen models requires authorized access to those external artifacts and the recorded training settings. 
 
 ## License
 
