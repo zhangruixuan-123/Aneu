@@ -68,5 +68,4 @@ outputs/
 results/
 _live_segmentation/
 
-# Keep local demonstration media out of the source release until separately reviewed.
-/Video/
+
