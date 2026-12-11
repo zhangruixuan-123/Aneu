@@ -3,7 +3,11 @@
 AneuDSAPilot is a research workflow for intracranial aneurysm segmentation and embolization-device planning from rotational digital subtraction angiography (DSA). It combines MambaClinix segmentation, ROI-based radiomics, and separate models for stent-use recommendation and framing-coil diameter prediction.
 
 **Research use only. Not for clinical decision-making.**
+## Software demonstration
 
+[![AneuDSAPilot demonstration](Video/AneuDSAPilot_cover.jpg)](Video/AneuDSAPilot.mp4)
+
+[Watch the full software demonstration](Video/AneuDSAPilot.mp4)
 ## Repository layout
 
 | Directory | Contents |
