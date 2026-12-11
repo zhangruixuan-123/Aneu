@@ -1,0 +1,12 @@
+# Modified by the AneuDSAPilot project for this source distribution.
+
+bsub -q gpu.legacy -gpu num=1:j_exclusive=yes:gmem=1G -L /bin/bash ". \"${NNUNET_LSF_ENV_SCRIPT:?Set NNUNET_LSF_ENV_SCRIPT}\" && cd \"${NNUNET_LSF_SOURCE_DIR:?Set NNUNET_LSF_SOURCE_DIR}\" && export nnUNet_keep_files_open=True && . nnunetv2/tests/integration_tests/run_integration_test.sh 996"
+bsub -q gpu.legacy -gpu num=1:j_exclusive=yes:gmem=1G -L /bin/bash ". \"${NNUNET_LSF_ENV_SCRIPT:?Set NNUNET_LSF_ENV_SCRIPT}\" && cd \"${NNUNET_LSF_SOURCE_DIR:?Set NNUNET_LSF_SOURCE_DIR}\" && export nnUNet_keep_files_open=True && . nnunetv2/tests/integration_tests/run_integration_test.sh 997"
+bsub -q gpu.legacy -gpu num=1:j_exclusive=yes:gmem=1G -L /bin/bash ". \"${NNUNET_LSF_ENV_SCRIPT:?Set NNUNET_LSF_ENV_SCRIPT}\" && cd \"${NNUNET_LSF_SOURCE_DIR:?Set NNUNET_LSF_SOURCE_DIR}\" && export nnUNet_keep_files_open=True && . nnunetv2/tests/integration_tests/run_integration_test.sh 998"
+bsub -q gpu.legacy -gpu num=1:j_exclusive=yes:gmem=1G -L /bin/bash ". \"${NNUNET_LSF_ENV_SCRIPT:?Set NNUNET_LSF_ENV_SCRIPT}\" && cd \"${NNUNET_LSF_SOURCE_DIR:?Set NNUNET_LSF_SOURCE_DIR}\" && export nnUNet_keep_files_open=True && . nnunetv2/tests/integration_tests/run_integration_test.sh 999"
+
+
+bsub -q gpu.legacy -gpu num=2:j_exclusive=yes:gmem=1G -L /bin/bash ". \"${NNUNET_LSF_ENV_SCRIPT:?Set NNUNET_LSF_ENV_SCRIPT}\" && cd \"${NNUNET_LSF_SOURCE_DIR:?Set NNUNET_LSF_SOURCE_DIR}\" && export nnUNet_keep_files_open=True && . nnunetv2/tests/integration_tests/run_integration_test_trainingOnly_DDP.sh 996"
+bsub -q gpu.legacy -gpu num=2:j_exclusive=yes:gmem=1G -L /bin/bash ". \"${NNUNET_LSF_ENV_SCRIPT:?Set NNUNET_LSF_ENV_SCRIPT}\" && cd \"${NNUNET_LSF_SOURCE_DIR:?Set NNUNET_LSF_SOURCE_DIR}\" && export nnUNet_keep_files_open=True && . nnunetv2/tests/integration_tests/run_integration_test_trainingOnly_DDP.sh 997"
+bsub -q gpu.legacy -gpu num=2:j_exclusive=yes:gmem=1G -L /bin/bash ". \"${NNUNET_LSF_ENV_SCRIPT:?Set NNUNET_LSF_ENV_SCRIPT}\" && cd \"${NNUNET_LSF_SOURCE_DIR:?Set NNUNET_LSF_SOURCE_DIR}\" && export nnUNet_keep_files_open=True && . nnunetv2/tests/integration_tests/run_integration_test_trainingOnly_DDP.sh 998"
+bsub -q gpu.legacy -gpu num=2:j_exclusive=yes:gmem=1G -L /bin/bash ". \"${NNUNET_LSF_ENV_SCRIPT:?Set NNUNET_LSF_ENV_SCRIPT}\" && cd \"${NNUNET_LSF_SOURCE_DIR:?Set NNUNET_LSF_SOURCE_DIR}\" && export nnUNet_keep_files_open=True && . nnunetv2/tests/integration_tests/run_integration_test_trainingOnly_DDP.sh 999"

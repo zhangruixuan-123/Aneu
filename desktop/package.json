@@ -1,0 +1,1 @@
+{"name":"aneudsapilot-desktop","version":"0.0.43","private":true,"main":"main.cjs","scripts":{"build":"tsc --noEmit && vite build --base ./","start":"electron ."},"dependencies":{"react":"19.3.1","react-dom":"19.3.1"},"devDependencies":{"@types/react":"19.3.3","@types/react-dom":"19.3.0","electron":"45.7.0","typescript":"7.0.2","vite":"8.4.2"}}

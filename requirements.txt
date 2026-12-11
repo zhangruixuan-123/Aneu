@@ -1,0 +1,22 @@
+# Core Windows research dependencies. Tested with Python 3.9.25.
+# This file does not install the GPU stack, segmentation fork, or model artifacts.
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.11.4
+nibabel==5.3.3
+SimpleITK==2.5.6
+Pillow==11.3.0
+PyWavelets==1.6.0
+pyradiomics==3.1.0
+scikit-learn==1.5.2
+joblib==1.5.3
+
+# Training, evaluation, and plotting utilities.
+openpyxl==3.1.5
+matplotlib==3.9.4
+xgboost==2.1.4
+lightgbm==4.6.0
+catboost==1.2.10
+
+# Install platform-specific PyTorch and segmentation dependencies separately.
+# See Segmentation/setup.py and docs/LIVE_SEGMENTATION.md.
